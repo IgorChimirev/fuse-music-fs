@@ -8,6 +8,9 @@
 *.so
 *.dylib
 *.wav
-!/assets/samples/*.wav
 __pycache__/
 *.pyc
+/tools/
+/third_party/
+/tests/
+/assets/samples/
