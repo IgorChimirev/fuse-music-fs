@@ -1,0 +1,8 @@
+# Observed with Ubuntu 26.04 FluidSynth 2.4.8 and its uninstrumented dependencies.
+# Narrow allocation stacks from libinstpatch (GObject property registration,
+# voice-cache types and an error path) and SDL3's audio-driver discovery.
+# No allocation function from this project's src/ is suppressed.
+leak:_ipatch_type_prop_init
+leak:ipatch_sf2_voice_cache_get_type
+leak:ipatch_file_default_open_method
+leak:libSDL3.so.0

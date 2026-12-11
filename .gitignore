@@ -1,0 +1,13 @@
+/build*/
+/cmake-build-*/
+/mnt/
+/.idea/
+.DS_Store
+*.o
+*.a
+*.so
+*.dylib
+*.wav
+!/assets/samples/*.wav
+__pycache__/
+*.pyc
